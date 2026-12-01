@@ -2,6 +2,8 @@
   "name": "profilex-react-assignment",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://amna-noor-portfolio.github.io/Task.github.io",
+
   "dependencies": {
     "ajv": "^8.20.0",
     "ajv-keywords": "^5.1.0",
@@ -10,9 +12,11 @@
     "react-scripts": "5.0.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build"
-  },
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"
+},
   "browserslist": {
     "production": [
       ">0.2%",

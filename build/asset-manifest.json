@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Task.github.io/static/css/main.f2fa82d3.css",
+    "main.js": "/Task.github.io/static/js/main.ab46cc3e.js",
+    "index.html": "/Task.github.io/index.html",
+    "main.f2fa82d3.css.map": "/Task.github.io/static/css/main.f2fa82d3.css.map",
+    "main.ab46cc3e.js.map": "/Task.github.io/static/js/main.ab46cc3e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f2fa82d3.css",
+    "static/js/main.ab46cc3e.js"
+  ]
+}
